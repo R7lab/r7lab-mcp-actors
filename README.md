@@ -8,6 +8,8 @@ Ultra-lightweight **256 MB pure-HTTP** data extraction & intelligence Actors bui
 
 ---
 
+> **Try it free in your browser (zero login)**: Audit any single domain for GEO/AEO, `/llms.txt`, AI crawler `robots.txt`, Schema.org & Post-Quantum TLS 1.3 live at [**r7ai.xyz/geo**](https://r7ai.xyz/geo) — then use `r7lab/geo-aeo-llms-auditor` below for bulk 1,000+ domain runs or Claude/Cursor MCP.
+
 ## Live Cloud-Verified Actor Fleet
 
 | Actor | Use Case | Cloud Peak RAM | Live Run Cost | Apify Store |
