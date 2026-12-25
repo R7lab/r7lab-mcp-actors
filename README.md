@@ -20,12 +20,13 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 
 ---
 
-## Two Ways to Connect via MCP (Claude Desktop / Cursor / Windsurf)
+## Three Ways to Connect: Hosted MCP, Apify Bulk & Direct x402 REST APIs
 
 | Option | Endpoint | Auth / Cost | Best For |
 | :--- | :--- | :--- | :--- |
-| **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free) | Instant plug-and-play testing & interactive agent research |
+| **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free; `$0.01` x402 overflow) | Instant plug-and-play testing & interactive agent research |
 | **2. Unlimited Bulk Apify MCP** | `https://mcp.apify.com/?actors=r7lab/...` | Apify API Token (Pay-Per-Event / usage) | Production pipelines, 1,000+ record batch runs & scheduled datasets |
+| **3. Direct x402 Paid REST APIs** | `https://r7ai.xyz/mcp/v1/<slug>` *(HTTP 402 + Bazaar)* | **No account / no API key** (`$0.01` USDC on Base or Polygon via PayAI) | Autonomous `x402-fetch` agents, zero hourly cap, instant pay-per-call |
 
 ### Option 1: Zero-Signup Free Hosted MCP (`https://r7ai.xyz/mcp`)
 
@@ -80,6 +81,33 @@ Need high-volume batch runs (1,000+ domains, full category scrapes, or persisten
 ```
 
 See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json) for the ready-to-paste Apify MCP config.
+
+### Option 3: Direct Pay-Per-Call x402 REST APIs (`$0.01` USDC on Base/Polygon, Zero Account)
+
+Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** agents that want zero rate limits, higher per-call batch caps, and no account or API key. Every `/v1/<slug>` endpoint returns an immediate spec-compliant **HTTP `402 Payment Required`** challenge with **`extensions.bazaar`** discovery metadata and settles **`$0.01` USDC** on **Base** or **Polygon** via the [PayAI Facilitator](https://facilitator.payai.network) (`X-PAYMENT` / `PAYMENT-SIGNATURE` header; on-chain settlement runs only after successful tool execution, returning a base64 `X-PAYMENT-RESPONSE` receipt).
+
+- **Machine-readable x402 discovery catalog**: [`https://r7ai.xyz/mcp/.well-known/x402`](https://r7ai.xyz/mcp/.well-known/x402)
+
+| Direct x402 REST Endpoint (`POST`) | Underlying Engine | Price (Base / Polygon USDC) |
+| :--- | :--- | :---: |
+| `https://r7ai.xyz/mcp/v1/geo-audit` | `geo_aeo_pqc_audit` — GEO/AEO, `/llms.txt`, 10-bot `robots.txt` & PQC TLS 1.3 | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/prediction-markets` | `prediction_markets_scan` — Kalshi v2, Polymarket & Manifold quotes/arb/L2 | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/trustmrr` | `trustmrr_revenue_intel` — Verified startup MRR, `/acquire` multiples & X leads | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/app-store` | `app_extension_store_intel` — Apple, Google Play & Chrome Web Store + MV3 audit | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/yc-startups` | `ycombinator_startup_intel` — 6,425+ YC startups, founders & salary-banded jobs | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/korea-kimchi` | `korea_crypto_kimchi_intel` — Korea Kimchi Premium, KRW spreads & perp funding | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/naver-korea` | `naver_korea_intel` — Naver Blog full-text & Naver Finance KOSPI/KOSDAQ | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/musinsa-kfashion` | `musinsa_kfashion_intel` — Musinsa live rankings, search & verified reviews | `$0.01` |
+
+```bash
+# 1. Inspect the full 8-endpoint x402 discovery catalog (HTTP 200)
+curl -s https://r7ai.xyz/mcp/.well-known/x402 | jq '.endpoints | map({url, price_usd})'
+
+# 2. Probe any /v1/<slug> endpoint for immediate HTTP 402 + extensions.bazaar metadata
+curl -i -X POST https://r7ai.xyz/mcp/v1/korea-kimchi \
+  -H "Content-Type: application/json" \
+  -d '{"mode":"kimchi_premium","symbols":["BTC","ETH","SOL"]}'
+```
 
 ---
 
