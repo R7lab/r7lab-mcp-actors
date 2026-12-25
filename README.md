@@ -1,5 +1,7 @@
 # R7Lab 256MB Pure-HTTP MCP Server & Apify Actors
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-r7lab-mcp-actors-70ff1cd9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-r7lab-mcp-actors-70ff1cd9)
+
 [![Direct Free MCP](https://img.shields.io/badge/Free_Hosted_MCP-r7ai.xyz%2Fmcp-6366F1?style=flat-square)](https://r7ai.xyz/mcp)
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.R7lab%2Fr7lab--mcp--actors-0EA5E9?style=flat-square)](server.json)
 [![Apify Profile](https://img.shields.io/badge/Apify_Store-r7lab-00C795?style=flat-square&logo=apify)](https://apify.com/r7lab)
