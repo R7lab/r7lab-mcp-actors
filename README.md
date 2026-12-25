@@ -12,11 +12,17 @@ Ultra-lightweight **256 MB pure-HTTP** intelligence & data extraction tools buil
 Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server (**`https://r7ai.xyz/mcp`**, 15 calls/hr free), or scale to **1,000+ record batch runs** via Apify Hosted MCP (`https://mcp.apify.com`).
 
 > **Try free in your browser (zero login)**:
-> - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
+> - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor (50-Company Census)**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
+> - **Chrome Extension MV3 Security Auditor & App/Play Store Radar (30 Top Extensions / 311M Installs)**: [**r7ai.xyz/ext**](https://r7ai.xyz/ext)
+> - **Y Combinator 6,425+ Startup Intelligence Terminal (Through W27)**: [**r7ai.xyz/yc**](https://r7ai.xyz/yc)
 > - **Live Kalshi + Polymarket + Manifold Arbitrage Scanner**: [**r7ai.xyz/arb**](https://r7ai.xyz/arb)
-> - **Verified SaaS MRR & M&A Valuation Multiples Radar**: [**r7ai.xyz/mrr**](https://r7ai.xyz/mrr)
-> - **Real-Time Korea Kimchi Premium & Perp Basis Radar**: [**r7ai.xyz/kimchi**](https://r7ai.xyz/kimchi)
-> - **Post-Quantum TLS 1.3 & SSH Wire Prober + Remote MCP**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz) (`https://pqc.r7ai.xyz/api/mcp`)
+> - **Verified SaaS MRR & M&A Valuation Multiples Radar (117+ Startups)**: [**r7ai.xyz/mrr**](https://r7ai.xyz/mrr)
+> - **Real-Time Korea Kimchi Premium & Perp Basis Radar (50 EN+KR Coin Pages)**: [**r7ai.xyz/kimchi**](https://r7ai.xyz/kimchi)
+> - **Post-Quantum TLS 1.3 & SSH Wire Prober + Remote/Stdio MCP**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz) (`https://pqc.r7ai.xyz/api/mcp`)
+>
+> **Empirical Research Reports**:
+> - [2026-12 AI Search Readiness & `/llms.txt` Census (50 Top AI & Tech Domains)](docs/ai-search-readiness-census-2026-12.md)
+> - [2026-12 Chrome Extension MV3 Permission & Security Audit (30 Top Extensions, 311.6M Installs)](docs/chrome-extensions-mv3-audit-2026-12.md)
 
 ---
 
