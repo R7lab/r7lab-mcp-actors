@@ -6,6 +6,7 @@
 [![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.R7lab%2Fr7lab--mcp--actors-0EA5E9?style=flat-square)](server.json)
 [![Apify Profile](https://img.shields.io/badge/Apify_Store-r7lab-00C795?style=flat-square&logo=apify)](https://apify.com/r7lab)
 [![Memory](https://img.shields.io/badge/Memory-256MB_Pure_HTTP-10B981?style=flat-square)](#benchmarks)
+[![Glama MCP Server](https://glama.ai/mcp/servers/R7lab/r7lab-mcp-actors/badges/score.svg)](https://glama.ai/mcp/servers/R7lab/r7lab-mcp-actors)
 
 Ultra-lightweight **256 MB pure-HTTP** intelligence & data extraction tools built for **Claude Desktop, Cursor, Windsurf, Cline**, and automated Python/Node.js pipelines — **zero headless browser overhead, 16× lower compute footprint** than 4 GB Playwright/Puppeteer scrapers.
 
@@ -68,6 +69,12 @@ For stdio-only MCP clients that do not yet support remote Streamable HTTP direct
 ```
 
 > Official MCP Registry metadata is defined in [`server.json`](server.json) (`io.github.R7lab/r7lab-mcp-actors`).
+
+### Try Online on Glama
+
+View the R7Lab MCP server listing on [Glama (`R7lab/r7lab-mcp-actors`)](https://glama.ai/mcp/servers/R7lab/r7lab-mcp-actors) to:
+- Browse all 8 pure-HTTP MCP tools, schemas, and the live quality score badge.
+- Test the hosted Streamable-HTTP server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### Option 2: Unlimited Bulk Apify Hosted MCP (`https://mcp.apify.com`)
 
