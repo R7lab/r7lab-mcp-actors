@@ -1,30 +1,60 @@
-# R7Lab 256MB Pure-HTTP Apify Actors & MCP Tools
+# R7Lab 256MB Pure-HTTP MCP Server & Apify Actors
 
+[![Direct Free MCP](https://img.shields.io/badge/Free_Hosted_MCP-r7ai.xyz%2Fmcp-6366F1?style=flat-square)](https://r7ai.xyz/mcp)
+[![MCP Registry](https://img.shields.io/badge/MCP_Registry-io.github.R7lab%2Fr7lab--mcp--actors-0EA5E9?style=flat-square)](server.json)
 [![Apify Profile](https://img.shields.io/badge/Apify_Store-r7lab-00C795?style=flat-square&logo=apify)](https://apify.com/r7lab)
-[![MCP Compatible](https://img.shields.io/badge/MCP-mcp.apify.com-6366F1?style=flat-square)](https://mcp.apify.com)
 [![Memory](https://img.shields.io/badge/Memory-256MB_Pure_HTTP-10B981?style=flat-square)](#benchmarks)
 
-Ultra-lightweight **256 MB pure-HTTP** data extraction & intelligence Actors built for AI Agents (Claude Desktop, Cursor, Windsurf, Cline via Apify Hosted MCP) and automated Python/Node.js pipelines — **zero headless browser overhead, 16× lower compute footprint** than 4 GB Playwright/Puppeteer scrapers.
+Ultra-lightweight **256 MB pure-HTTP** intelligence & data extraction tools built for **Claude Desktop, Cursor, Windsurf, Cline**, and automated Python/Node.js pipelines — **zero headless browser overhead, 16× lower compute footprint** than 4 GB Playwright/Puppeteer scrapers.
+
+Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server (**`https://r7ai.xyz/mcp`**, 15 calls/hr free), or scale to **1,000+ record batch runs** via Apify Hosted MCP (`https://mcp.apify.com`).
+
+> **Try free in your browser (zero login)**:
+> - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
+> - **Live Kalshi + Polymarket + Manifold Arbitrage Scanner**: [**r7ai.xyz/arb**](https://r7ai.xyz/arb)
+> - **Post-Quantum TLS 1.3 & SSH Wire Prober + Top-50 Census**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz)
 
 ---
 
-> **Try it free in your browser (zero login)**: Audit any single domain for GEO/AEO, `/llms.txt`, AI crawler `robots.txt`, Schema.org & Post-Quantum TLS 1.3 live at [**r7ai.xyz/geo**](https://r7ai.xyz/geo) — then use `r7lab/geo-aeo-llms-auditor` below for bulk 1,000+ domain runs or Claude/Cursor MCP.
+## Two Ways to Connect via MCP (Claude Desktop / Cursor / Windsurf)
 
-## Live Cloud-Verified Actor Fleet
+| Option | Endpoint | Auth / Cost | Best For |
+| :--- | :--- | :--- | :--- |
+| **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free) | Instant plug-and-play testing & interactive agent research |
+| **2. Unlimited Bulk Apify MCP** | `https://mcp.apify.com/?actors=r7lab/...` | Apify API Token (Pay-Per-Event / usage) | Production pipelines, 1,000+ record batch runs & scheduled datasets |
 
-| Actor | Use Case | Cloud Peak RAM | Live Run Cost | Apify Store |
-| :--- | :--- | :---: | :---: | :--- |
-| ![GEO](assets/geo-aeo-llms-auditor.png) **`r7lab/geo-aeo-llms-auditor`** | Bulk AI Search Readiness (GEO/AEO), `/llms.txt`, AI crawler `robots.txt` (`GPTBot`/`ClaudeBot`/`PerplexityBot`), Schema.org JSON-LD & RFC 10024 Post-Quantum TLS 1.3 auditor | **68.9 MB** | `~$0.00013` | [`apify.com/r7lab/geo-aeo-llms-auditor`](https://apify.com/r7lab/geo-aeo-llms-auditor) |
-| ![ARB](assets/prediction-markets-arb-api.png) **`r7lab/prediction-markets-arb-api`** | Unified prediction markets feed, cross-venue YES probability arbitrage scanner & Kalshi orderbook depth across **Kalshi v2 + Polymarket Gamma + Manifold** | **82–106 MB** | `~$0.00013` | [`apify.com/r7lab/prediction-markets-arb-api`](https://apify.com/r7lab/prediction-markets-arb-api) |
-| ![MRR](assets/trustmrr-revenue-scraper.png) **`r7lab/trustmrr-revenue-scraper`** | TrustMRR verified startup MRR, 30d/all-time revenue, 14,000+ startup directory, `/acquire` M&A asking multiples & founder X/Twitter leads | **77–100 MB** | `~$0.00011` | [`apify.com/r7lab/trustmrr-revenue-scraper`](https://apify.com/r7lab/trustmrr-revenue-scraper) |
-| ![NAVER](assets/naver-blog-finance-scraper.png) **`r7lab/naver-blog-finance-scraper`** | Korean **Naver Blog** full-text extractor (SmartEditor ONE, tags, images, KST timestamps) & **Naver Finance** KOSPI/KOSDAQ rankings, fundamentals (PER/PBR/EPS/52W), investor flows & live news | **58–79 MB** | `~$0.00012` | [`apify.com/r7lab/naver-blog-finance-scraper`](https://apify.com/r7lab/naver-blog-finance-scraper) |
-| ![MUSINSA](assets/musinsa-commerce-scraper.png) **`r7lab/musinsa-commerce-scraper`** | **Musinsa (무신사)** Korea #1 K-fashion pure-JSON scraper: real-time category rankings with live viewer/buyer counts, keyword search with KRW discounts, and verified customer reviews with sizing surveys | **46–81 MB** | `~$0.00010` | [`apify.com/r7lab/musinsa-commerce-scraper`](https://apify.com/r7lab/musinsa-commerce-scraper) |
+### Option 1: Zero-Signup Free Hosted MCP (`https://r7ai.xyz/mcp`)
 
----
+Paste into **Claude Desktop**, **Cursor** (`.cursor/mcp.json`), or **Windsurf** — no account or token required:
 
-## 1-Minute MCP Setup (Claude Desktop / Cursor / Windsurf)
+```json
+{
+  "mcpServers": {
+    "r7lab": {
+      "url": "https://r7ai.xyz/mcp"
+    }
+  }
+}
+```
 
-Connect any R7Lab Actor directly to your AI coding or research assistant through Apify's official Hosted MCP Server (`https://mcp.apify.com`):
+For stdio-only MCP clients that do not yet support remote Streamable HTTP directly, bridge via `mcp-remote`:
+
+```json
+{
+  "mcpServers": {
+    "r7lab": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://r7ai.xyz/mcp"]
+    }
+  }
+}
+```
+
+> Official MCP Registry metadata is defined in [`server.json`](server.json) (`io.github.R7lab/r7lab-mcp-actors`).
+
+### Option 2: Unlimited Bulk Apify Hosted MCP (`https://mcp.apify.com`)
+
+Need high-volume batch runs (1,000+ domains, full category scrapes, or persistent Apify datasets)? Connect all 5 cloud-verified R7Lab Actors via Apify's official Hosted MCP server:
 
 ```json
 {
@@ -39,11 +69,23 @@ Connect any R7Lab Actor directly to your AI coding or research assistant through
 }
 ```
 
-See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json) for ready-to-paste config.
+See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json) for the ready-to-paste Apify MCP config.
 
 ---
 
-## Python SDK Quickstart
+## Live Tool & Cloud-Verified Actor Fleet
+
+| Tool / Actor | Capabilities & Blue-Ocean Coverage | Cloud Peak RAM | Live Apify Cost | Apify Store |
+| :--- | :--- | :---: | :---: | :--- |
+| ![MUSINSA](assets/musinsa-commerce-scraper.png) **`r7lab/musinsa-commerce-scraper`** | **Musinsa (무신사)** Korea #1 K-fashion pure-JSON scraper: real-time category rankings with live viewer/buyer counts, keyword search with KRW discounts, and verified customer reviews with sizing surveys | **46–81 MB** | `~$0.00010` | [`apify.com/r7lab/musinsa-commerce-scraper`](https://apify.com/r7lab/musinsa-commerce-scraper) |
+| ![NAVER](assets/naver-blog-finance-scraper.png) **`r7lab/naver-blog-finance-scraper`** | Korean **Naver Blog** full-text extractor (SmartEditor ONE, tags, images, KST timestamps) & **Naver Finance** KOSPI/KOSDAQ rankings, fundamentals (PER/PBR/EPS/52W), investor flows & live news | **58–79 MB** | `~$0.00012` | [`apify.com/r7lab/naver-blog-finance-scraper`](https://apify.com/r7lab/naver-blog-finance-scraper) |
+| ![MRR](assets/trustmrr-revenue-scraper.png) **`r7lab/trustmrr-revenue-scraper`** | **TrustMRR** verified startup MRR, 30d/all-time revenue, 14,000+ startup directory, `/acquire` M&A asking multiples & founder X/Twitter leads | **77–100 MB** | `~$0.00011` | [`apify.com/r7lab/trustmrr-revenue-scraper`](https://apify.com/r7lab/trustmrr-revenue-scraper) |
+| ![ARB](assets/prediction-markets-arb-api.png) **`r7lab/prediction-markets-arb-api`** | Unified prediction markets feed, cross-venue YES probability arbitrage scanner & Kalshi orderbook depth across **Kalshi v2 + Polymarket Gamma + Manifold** | **82–106 MB** | `~$0.00013` | [`apify.com/r7lab/prediction-markets-arb-api`](https://apify.com/r7lab/prediction-markets-arb-api) |
+| ![GEO](assets/geo-aeo-llms-auditor.png) **`r7lab/geo-aeo-llms-auditor`** | Bulk AI Search Readiness (**GEO/AEO**), `/llms.txt`, AI crawler `robots.txt` (`GPTBot`/`ClaudeBot`/`PerplexityBot`), Schema.org JSON-LD & RFC 10024 **Post-Quantum TLS 1.3** auditor | **68.9 MB** | `~$0.00013` | [`apify.com/r7lab/geo-aeo-llms-auditor`](https://apify.com/r7lab/geo-aeo-llms-auditor) |
+
+---
+
+## Python SDK Quickstart (Bulk Apify Runs)
 
 ```bash
 pip install apify-client
@@ -77,7 +119,7 @@ Full examples for all 5 Actors are in [`examples/python_quickstart.py`](examples
 
 ## Benchmarks
 
-Every Actor in this collection was engineered by reverse-engineering clean HTTP/JSON/XHR endpoints instead of spinning up 4 GB Chromium containers:
+Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR endpoints instead of spinning up 4 GB Chromium containers:
 
 - **Memory footprint**: **46–106 MB peak RSS** (runs comfortably inside Apify's lowest 256 MB memory tier).
 - **Cold-start + execution**: **0.2–4.5 seconds** for typical payloads.
@@ -87,8 +129,8 @@ Every Actor in this collection was engineered by reverse-engineering clean HTTP/
 
 ## Related Open-Source Infrastructure by R7Lab
 
-- **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz)) — Zero-dependency RFC 8446 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH KEXINIT, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
+- **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz)) — Zero-dependency RFC 8446 §4.2.8 empty-`key_share` 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH `KEXINIT`, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
 
 ## License
 
-MIT License for documentation, configs, icons, and SDK examples in this companion repository.
+MIT License for documentation, MCP registry manifests, configs, icons, and SDK examples in this companion repository.
