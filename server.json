@@ -3,7 +3,7 @@
   "name": "io.github.R7lab/r7lab-mcp-actors",
   "title": "R7Lab MCP: App/Chrome Store, YC, Kimchi Crypto, Musinsa & GEO",
   "description": "8 zero-key MCP tools: App/Chrome Store, YC 6400+, Korea Kimchi/Upbit, Musinsa, Naver, MRR & GEO.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "websiteUrl": "https://github.com/R7lab/r7lab-mcp-actors",
   "repository": {
     "url": "https://github.com/R7lab/r7lab-mcp-actors",
@@ -28,7 +28,8 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "freeTier": "15 calls/hr without signup or API key via https://r7ai.xyz/mcp",
-      "bulkHostedMcp": "https://mcp.apify.com/?actors=r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
+      "x402RestDiscovery": "https://r7ai.xyz/.well-known/x402 ($0.01/call Base/Polygon USDC via PayAI facilitator, zero rate limit)",
+      "bulkHostedMcp": "https://mcp.apify.com/?actors=r7lab/app-extension-store-scraper,r7lab/yc-startup-intelligence-scraper,r7lab/korea-kimchi-perp-api,r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
       "categories": [
         "app-store-intel",
         "chrome-extensions",
