@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.R7lab/r7lab-mcp-actors",
-  "title": "R7Lab MCP: Musinsa, Naver, TrustMRR, Arb & GEO/PQC",
-  "description": "Musinsa, Naver Blog/KOSPI, TrustMRR, Kalshi+Polymarket+Manifold arb & GEO/llms.txt/PQC TLS tools.",
-  "version": "1.0.0",
+  "title": "R7Lab MCP: App/Chrome Store, YC, Kimchi Crypto, Musinsa & GEO",
+  "description": "8 zero-key MCP tools: App/Chrome Store, YC 6400+, Korea Kimchi/Upbit, Musinsa, Naver, MRR & GEO.",
+  "version": "1.1.0",
   "websiteUrl": "https://github.com/R7lab/r7lab-mcp-actors",
   "repository": {
     "url": "https://github.com/R7lab/r7lab-mcp-actors",
@@ -30,6 +30,10 @@
       "freeTier": "15 calls/hr without signup or API key via https://r7ai.xyz/mcp",
       "bulkHostedMcp": "https://mcp.apify.com/?actors=r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
       "categories": [
+        "app-store-intel",
+        "chrome-extensions",
+        "ycombinator-startups",
+        "korea-crypto-kimchi",
         "korean-commerce",
         "financial-data",
         "startup-revenue",
@@ -37,11 +41,14 @@
         "geo-aeo-security"
       ],
       "tools": [
-        "Musinsa K-Fashion Commerce (live rankings, KRW search, verified sizing reviews)",
-        "Naver Blog & KOSPI/KOSDAQ Finance (SmartEditor ONE full-text, KRX fundamentals & flows)",
-        "TrustMRR Verified Startup Revenue (14,000+ startups, /acquire M&A multiples, founder leads)",
-        "Kalshi + Polymarket + Manifold Arbitrage (cross-venue spreads & Kalshi orderbook depth)",
-        "GEO/AEO/llms.txt AI Search Readiness & Post-Quantum TLS 1.3 (RFC 10024) Auditor"
+        "app_extension_store_intel: Apple App Store, Google Play & Chrome Web Store search, reviews & manifest.json security audits",
+        "ycombinator_startup_intel: 6,425+ Y Combinator startups (through W26/2027), founders X/LinkedIn & open salary-banded jobs",
+        "korea_crypto_kimchi_intel: Real-time Korean Kimchi Premium, Upbit/Bithumb/Coinone spreads, L2 depth & Binance/Bybit/OKX/Hyperliquid perp funding",
+        "musinsa_kfashion_intel: Musinsa live rankings, viewer/buyer engagement, KRW search & verified reviews",
+        "naver_korea_intel: Naver Blog SmartEditor ONE full-text & Naver Finance KOSPI/KOSDAQ fundamentals & investor flows",
+        "trustmrr_revenue_intel: Verified startup MRR, 14,000+ directory, /acquire M&A asking multiples & founder leads",
+        "prediction_markets_scan: Kalshi v2 + Polymarket Gamma + Manifold unified quotes, cross-venue arbitrage & Kalshi orderbooks",
+        "geo_aeo_pqc_audit: AI Search Readiness (GEO/AEO), /llms.txt, AI crawler robots.txt, JSON-LD & RFC 10024 Post-Quantum TLS 1.3"
       ]
     }
   }
