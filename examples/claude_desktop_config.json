@@ -1,7 +1,13 @@
 {
   "mcpServers": {
+    "r7lab-free": {
+      "url": "https://r7ai.xyz/mcp"
+    },
+    "pqc-radar": {
+      "url": "https://pqc.r7ai.xyz/api/mcp"
+    },
     "r7lab-apify-tools": {
-      "url": "https://mcp.apify.com/?actors=r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
+      "url": "https://mcp.apify.com/?actors=r7lab/app-extension-store-scraper,r7lab/yc-startup-intelligence-scraper,r7lab/korea-kimchi-perp-api,r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
       }

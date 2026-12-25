@@ -13,7 +13,8 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 > - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
 > - **Live Kalshi + Polymarket + Manifold Arbitrage Scanner**: [**r7ai.xyz/arb**](https://r7ai.xyz/arb)
 > - **Verified SaaS MRR & M&A Valuation Multiples Radar**: [**r7ai.xyz/mrr**](https://r7ai.xyz/mrr)
-> - **Post-Quantum TLS 1.3 & SSH Wire Prober + Top-50 Census**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz)
+> - **Real-Time Korea Kimchi Premium & Perp Basis Radar**: [**r7ai.xyz/kimchi**](https://r7ai.xyz/kimchi)
+> - **Post-Quantum TLS 1.3 & SSH Wire Prober + Remote MCP**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz) (`https://pqc.r7ai.xyz/api/mcp`)
 
 ---
 
@@ -25,6 +26,12 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 | **2. Unlimited Bulk Apify MCP** | `https://mcp.apify.com/?actors=r7lab/...` | Apify API Token (Pay-Per-Event / usage) | Production pipelines, 1,000+ record batch runs & scheduled datasets |
 
 ### Option 1: Zero-Signup Free Hosted MCP (`https://r7ai.xyz/mcp`)
+
+**Claude Code (1-line CLI):**
+
+```bash
+claude mcp add --transport http r7lab https://r7ai.xyz/mcp
+```
 
 Paste into **Claude Desktop**, **Cursor** (`.cursor/mcp.json`), or **Windsurf** — no account or token required:
 
@@ -55,13 +62,13 @@ For stdio-only MCP clients that do not yet support remote Streamable HTTP direct
 
 ### Option 2: Unlimited Bulk Apify Hosted MCP (`https://mcp.apify.com`)
 
-Need high-volume batch runs (1,000+ domains, full category scrapes, or persistent Apify datasets)? Connect all 5 cloud-verified R7Lab Actors via Apify's official Hosted MCP server:
+Need high-volume batch runs (1,000+ domains, full category scrapes, or persistent Apify datasets)? Connect all 8 cloud-verified R7Lab Actors via Apify's official Hosted MCP server:
 
 ```json
 {
   "mcpServers": {
     "r7lab-apify-tools": {
-      "url": "https://mcp.apify.com/?actors=r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
+      "url": "https://mcp.apify.com/?actors=r7lab/app-extension-store-scraper,r7lab/yc-startup-intelligence-scraper,r7lab/korea-kimchi-perp-api,r7lab/geo-aeo-llms-auditor,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
       }
@@ -74,18 +81,18 @@ See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json)
 
 ---
 
-## Live Tool & Cloud-Verified Actor Fleet
+## Live Tool & Cloud-Verified 8-Actor Fleet
 
 | Tool / Actor | Capabilities & Blue-Ocean Coverage | Cloud Peak RAM | Live Apify Cost | Apify Store |
 | :--- | :--- | :---: | :---: | :--- |
-| ![MUSINSA](assets/musinsa-commerce-scraper.png) **`r7lab/musinsa-commerce-scraper`** | **Musinsa (무신사)** Korea #1 K-fashion pure-JSON scraper: real-time category rankings with live viewer/buyer counts, keyword search with KRW discounts, and verified customer reviews with sizing surveys | **46–81 MB** | `~$0.00010` | [`apify.com/r7lab/musinsa-commerce-scraper`](https://apify.com/r7lab/musinsa-commerce-scraper) |
-| ![NAVER](assets/naver-blog-finance-scraper.png) **`r7lab/naver-blog-finance-scraper`** | Korean **Naver Blog** full-text extractor (SmartEditor ONE, tags, images, KST timestamps) & **Naver Finance** KOSPI/KOSDAQ rankings, fundamentals (PER/PBR/EPS/52W), investor flows & live news | **58–79 MB** | `~$0.00012` | [`apify.com/r7lab/naver-blog-finance-scraper`](https://apify.com/r7lab/naver-blog-finance-scraper) |
-| ![MRR](assets/trustmrr-revenue-scraper.png) **`r7lab/trustmrr-revenue-scraper`** | **TrustMRR** verified startup MRR, 30d/all-time revenue, 14,000+ startup directory, `/acquire` M&A asking multiples & founder X/Twitter leads | **77–100 MB** | `~$0.00011` | [`apify.com/r7lab/trustmrr-revenue-scraper`](https://apify.com/r7lab/trustmrr-revenue-scraper) |
+| ![APPEXT](assets/app-extension-store-scraper.png) **`r7lab/app-extension-store-scraper`** | Unified **Apple App Store**, **Google Play Store** (multi-page `batchexecute` reviews) & **Chrome Web Store** (user counts, developer emails & full MV3 `manifest.json` permission security audit) | **53–54 MB** | `~$0.00010` | [`apify.com/r7lab/app-extension-store-scraper`](https://apify.com/r7lab/app-extension-store-scraper) |
+| ![YC](assets/yc-startup-intelligence-scraper.png) **`r7lab/yc-startup-intelligence-scraper`** | Search **6,425+ Y Combinator startups** (daily-updated through W26/2027), batch analytics, plus live founder X/LinkedIn handles & salary-banded open jobs directly from `ycombinator.com` | **49–54 MB** | `~$0.00010` | [`apify.com/r7lab/yc-startup-intelligence-scraper`](https://apify.com/r7lab/yc-startup-intelligence-scraper) |
+| ![KIMCHI](assets/korea-kimchi-perp-api.png) **`r7lab/korea-kimchi-perp-api`** | Real-time **Korean Kimchi Premium (%)**, **Upbit/Bithumb/Coinone** KRW spreads, **Hana Bank USD/KRW FX** & **Hyperliquid/OKX/Kraken** multi-venue perp funding + basis (`546` KRW pairs + `930` perps in `~1.1s`) | **57–63 MB** | `~$0.00011` | [`apify.com/r7lab/korea-kimchi-perp-api`](https://apify.com/r7lab/korea-kimchi-perp-api) |
+| ![GEO](assets/geo-aeo-llms-auditor.png) **`r7lab/geo-aeo-llms-auditor`** | Bulk AI Search Readiness (**GEO/AEO**), `/llms.txt`, 10-bot AI crawler `robots.txt` (`GPTBot`/`ClaudeBot`/`PerplexityBot`), Schema.org JSON-LD & RFC 10024 **Post-Quantum TLS 1.3** auditor | **68.9 MB** | `~$0.00013` | [`apify.com/r7lab/geo-aeo-llms-auditor`](https://apify.com/r7lab/geo-aeo-llms-auditor) |
 | ![ARB](assets/prediction-markets-arb-api.png) **`r7lab/prediction-markets-arb-api`** | Unified prediction markets feed, cross-venue YES probability arbitrage scanner & Kalshi orderbook depth across **Kalshi v2 + Polymarket Gamma + Manifold** | **82–106 MB** | `~$0.00013` | [`apify.com/r7lab/prediction-markets-arb-api`](https://apify.com/r7lab/prediction-markets-arb-api) |
-| ![GEO](assets/geo-aeo-llms-auditor.png) **`r7lab/geo-aeo-llms-auditor`** | Bulk AI Search Readiness (**GEO/AEO**), `/llms.txt`, AI crawler `robots.txt` (`GPTBot`/`ClaudeBot`/`PerplexityBot`), Schema.org JSON-LD & RFC 10024 **Post-Quantum TLS 1.3** auditor | **68.9 MB** | `~$0.00013` | [`apify.com/r7lab/geo-aeo-llms-auditor`](https://apify.com/r7lab/geo-aeo-llms-auditor) |
-| **`app_extension_store_intel`** *(MCP v1.1)* | Unified **Apple App Store**, **Google Play Store** (`batchexecute` live reviews) & **Chrome Web Store** (exact user counts, developer emails & full `manifest.json` permission security audit) | **68.8 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
-| **`ycombinator_startup_intel`** *(MCP v1.1)* | Search **6,425+ Y Combinator startups** (daily-updated through W26/2027) in `<3 ms`, plus live founder X/LinkedIn handles & salary-banded open jobs directly from `ycombinator.com` | **14.1 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
-| **`korea_crypto_kimchi_intel`** *(MCP v1.1)* | Real-time **Korean Kimchi Premium (%)**, **Upbit/Bithumb/Coinone** domestic KRW spreads, L2 orderbook slippage & **Binance/Bybit/OKX/Hyperliquid** perp funding matrix in `~250 ms` from Seoul | **41.6 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
+| ![MRR](assets/trustmrr-revenue-scraper.png) **`r7lab/trustmrr-revenue-scraper`** | **TrustMRR** verified startup MRR, 30d/all-time revenue, 14,000+ startup directory, `/acquire` M&A asking multiples & founder X/Twitter leads | **77–100 MB** | `~$0.00011` | [`apify.com/r7lab/trustmrr-revenue-scraper`](https://apify.com/r7lab/trustmrr-revenue-scraper) |
+| ![NAVER](assets/naver-blog-finance-scraper.png) **`r7lab/naver-blog-finance-scraper`** | Korean **Naver Blog** full-text extractor (SmartEditor ONE, tags, images, KST timestamps) & **Naver Finance** KOSPI/KOSDAQ rankings, fundamentals (PER/PBR/EPS/52W), investor flows & live news | **58–79 MB** | `~$0.00012` | [`apify.com/r7lab/naver-blog-finance-scraper`](https://apify.com/r7lab/naver-blog-finance-scraper) |
+| ![MUSINSA](assets/musinsa-commerce-scraper.png) **`r7lab/musinsa-commerce-scraper`** | **Musinsa (무신사)** Korea #1 K-fashion pure-JSON scraper: real-time category rankings with live viewer/buyer counts, keyword search with KRW discounts, and verified customer reviews with sizing surveys | **46–81 MB** | `~$0.00010` | [`apify.com/r7lab/musinsa-commerce-scraper`](https://apify.com/r7lab/musinsa-commerce-scraper) |
 
 ---
 
@@ -127,13 +134,13 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 
 - **Memory footprint**: **46–106 MB peak RSS** (runs comfortably inside Apify's lowest 256 MB memory tier).
 - **Cold-start + execution**: **0.2–4.5 seconds** for typical payloads.
-- **Explicit JSON Schema**: All 5 Actors ship strict `input_schema.json` + typed `dataset_schema.json` fields and Overview views so MCP agents invoke parameters cleanly without hallucinating keys.
+- **Explicit JSON Schema**: All 8 Actors ship strict `input_schema.json` + typed `dataset_schema.json` fields and Overview views so MCP agents invoke parameters cleanly without hallucinating keys.
 
 ---
 
 ## Related Open-Source Infrastructure by R7Lab
 
-- **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz)) — Zero-dependency RFC 8446 §4.2.8 empty-`key_share` 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH `KEXINIT`, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
+- **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz) · [Remote MCP](https://pqc.r7ai.xyz/api/mcp) · Official MCP Registry `io.github.R7lab/pqc-radar`) — Zero-dependency RFC 8446 §4.2.8 empty-`key_share` 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH `KEXINIT`, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
 
 ## License
 
