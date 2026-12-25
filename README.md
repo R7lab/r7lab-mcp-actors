@@ -12,6 +12,7 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 > **Try free in your browser (zero login)**:
 > - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
 > - **Live Kalshi + Polymarket + Manifold Arbitrage Scanner**: [**r7ai.xyz/arb**](https://r7ai.xyz/arb)
+> - **Verified SaaS MRR & M&A Valuation Multiples Radar**: [**r7ai.xyz/mrr**](https://r7ai.xyz/mrr)
 > - **Post-Quantum TLS 1.3 & SSH Wire Prober + Top-50 Census**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz)
 
 ---
@@ -82,6 +83,9 @@ See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json)
 | ![MRR](assets/trustmrr-revenue-scraper.png) **`r7lab/trustmrr-revenue-scraper`** | **TrustMRR** verified startup MRR, 30d/all-time revenue, 14,000+ startup directory, `/acquire` M&A asking multiples & founder X/Twitter leads | **77–100 MB** | `~$0.00011` | [`apify.com/r7lab/trustmrr-revenue-scraper`](https://apify.com/r7lab/trustmrr-revenue-scraper) |
 | ![ARB](assets/prediction-markets-arb-api.png) **`r7lab/prediction-markets-arb-api`** | Unified prediction markets feed, cross-venue YES probability arbitrage scanner & Kalshi orderbook depth across **Kalshi v2 + Polymarket Gamma + Manifold** | **82–106 MB** | `~$0.00013` | [`apify.com/r7lab/prediction-markets-arb-api`](https://apify.com/r7lab/prediction-markets-arb-api) |
 | ![GEO](assets/geo-aeo-llms-auditor.png) **`r7lab/geo-aeo-llms-auditor`** | Bulk AI Search Readiness (**GEO/AEO**), `/llms.txt`, AI crawler `robots.txt` (`GPTBot`/`ClaudeBot`/`PerplexityBot`), Schema.org JSON-LD & RFC 10024 **Post-Quantum TLS 1.3** auditor | **68.9 MB** | `~$0.00013` | [`apify.com/r7lab/geo-aeo-llms-auditor`](https://apify.com/r7lab/geo-aeo-llms-auditor) |
+| **`app_extension_store_intel`** *(MCP v1.1)* | Unified **Apple App Store**, **Google Play Store** (`batchexecute` live reviews) & **Chrome Web Store** (exact user counts, developer emails & full `manifest.json` permission security audit) | **68.8 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
+| **`ycombinator_startup_intel`** *(MCP v1.1)* | Search **6,425+ Y Combinator startups** (daily-updated through W26/2027) in `<3 ms`, plus live founder X/LinkedIn handles & salary-banded open jobs directly from `ycombinator.com` | **14.1 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
+| **`korea_crypto_kimchi_intel`** *(MCP v1.1)* | Real-time **Korean Kimchi Premium (%)**, **Upbit/Bithumb/Coinone** domestic KRW spreads, L2 orderbook slippage & **Binance/Bybit/OKX/Hyperliquid** perp funding matrix in `~250 ms` from Seoul | **41.6 MB** | Free on `/mcp` | [`r7ai.xyz/mcp`](https://r7ai.xyz/mcp) |
 
 ---
 
