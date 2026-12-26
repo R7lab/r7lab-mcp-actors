@@ -19,6 +19,10 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 > - **Live Kalshi + Polymarket + Manifold Arbitrage Scanner**: [**r7ai.xyz/arb**](https://r7ai.xyz/arb)
 > - **Verified SaaS MRR & M&A Valuation Multiples Radar (117+ Startups)**: [**r7ai.xyz/mrr**](https://r7ai.xyz/mrr)
 > - **Real-Time Korea Kimchi Premium & Perp Basis Radar (50 EN+KR Coin Pages)**: [**r7ai.xyz/kimchi**](https://r7ai.xyz/kimchi)
+> - **Substack Archives, 35 Category Leaderboards & Global Search Remote MCP**: [**r7ai.xyz/substack**](https://r7ai.xyz/substack) (`https://r7ai.xyz/substack/api/mcp`)
+> - **Hacker News Feeds, Structured Who Is Hiring Leads & Comment Trees Remote MCP**: [**r7ai.xyz/hn**](https://r7ai.xyz/hn) (`https://r7ai.xyz/hn/api/mcp`)
+> - **Podcast Directory, SSRF-Safe RSS Episodes, VTT Transcripts & Host Emails Remote MCP**: [**r7ai.xyz/podcast**](https://r7ai.xyz/podcast) (`https://r7ai.xyz/podcast/api/mcp`)
+> - **arXiv Research Papers, GitHub/HF Code Links & Crossref DOI Citations Remote MCP**: [**r7ai.xyz/arxiv**](https://r7ai.xyz/arxiv) (`https://r7ai.xyz/arxiv/api/mcp`)
 > - **Post-Quantum TLS 1.3 & SSH Wire Prober + Remote/Stdio MCP**: [**pqc.r7ai.xyz**](https://pqc.r7ai.xyz) (`https://pqc.r7ai.xyz/api/mcp`)
 >
 > **Empirical Research Reports**:
@@ -73,12 +77,12 @@ For stdio-only MCP clients that do not yet support remote Streamable HTTP direct
 ### Try Online on Glama
 
 View the R7Lab MCP server listing on [Glama (`R7lab/r7lab-mcp-actors`)](https://glama.ai/mcp/servers/R7lab/r7lab-mcp-actors) to:
-- Browse all 10 pure-HTTP MCP tools, schemas, and the live quality score badge.
+- Browse all 12 pure-HTTP MCP tools, schemas, and the live quality score badge.
 - Test the hosted Streamable-HTTP server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### Option 2: Unlimited Bulk Apify Hosted MCP (`https://mcp.apify.com`)
 
-Need high-volume batch runs (1,000+ domains, full category scrapes, or persistent Apify datasets)? Connect our **5 currently live public Pay-Per-Event Actors** (out of 11 cloud-verified 256 MB Actors) via Apify's official Hosted MCP server:
+Need high-volume batch runs (1,000+ domains, full category scrapes, or persistent Apify datasets)? Connect our **live public Pay-Per-Event Actors** (out of **13 cloud-verified 256 MB Actors**) via Apify's official Hosted MCP server:
 
 ```json
 {
@@ -99,9 +103,9 @@ See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json)
 
 Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** agents that want zero rate limits, higher per-call batch caps, and no account or API key. Every endpoint returns an immediate spec-compliant **HTTP `402 Payment Required`** challenge with **`extensions.bazaar`** discovery metadata and settles **`$0.01` USDC** on **Base** or **Polygon** via the [PayAI Facilitator](https://facilitator.payai.network) (`X-PAYMENT` / `PAYMENT-SIGNATURE` header; on-chain settlement runs only after successful tool execution, returning a base64 `X-PAYMENT-RESPONSE` receipt).
 
-- **Machine-readable x402 v2 discovery catalogs & live `x402scan.com` servers**:
-  - **R7Lab 10-endpoint x402 v2 server**: [`https://r7ai.xyz/.well-known/x402`](https://r7ai.xyz/.well-known/x402) ([`.json`](https://r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://r7ai.xyz/openapi.json`](https://r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902`](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902)
-  - **PQC-Radar batch x402 v2 server (11th endpoint)**: [`https://pqc.r7ai.xyz/.well-known/x402`](https://pqc.r7ai.xyz/.well-known/x402) ([`.json`](https://pqc.r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://pqc.r7ai.xyz/openapi.json`](https://pqc.r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad`](https://www.x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad)
+- **Machine-readable x402 v2 discovery catalogs & live `x402scan.com` servers (13 total endpoints)**:
+  - **R7Lab 12-endpoint x402 v2 server**: [`https://r7ai.xyz/.well-known/x402`](https://r7ai.xyz/.well-known/x402) ([`.json`](https://r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://r7ai.xyz/openapi.json`](https://r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902`](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902)
+  - **PQC-Radar batch x402 v2 server (13th endpoint)**: [`https://pqc.r7ai.xyz/.well-known/x402`](https://pqc.r7ai.xyz/.well-known/x402) ([`.json`](https://pqc.r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://pqc.r7ai.xyz/openapi.json`](https://pqc.r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad`](https://www.x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad)
 
 | Direct x402 v2 REST Endpoint (`POST`) | Underlying MCP Tool / Engine | Price (Base / Polygon USDC) |
 | :--- | :--- | :---: |
@@ -116,6 +120,8 @@ Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** a
 | `https://r7ai.xyz/mcp/v1/musinsa-kfashion` | `musinsa_kfashion_intel` — Musinsa live rankings, search & verified reviews | `$0.01` |
 | `https://r7ai.xyz/mcp/v1/substack` | `substack_intel` — Substack publication archives, full Markdown, 35 category leaderboards & global search | `$0.01` |
 | `https://r7ai.xyz/mcp/v1/hacker-news` | `hacker_news_intel` — Hacker News Firebase feeds, Algolia search, structured Who Is Hiring leads & comment trees | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/podcast-rss` | `podcast_rss_intel` — Apple Podcasts directory, SSRF-safe live RSS/Atom episodes, MP3/M4A & VTT transcripts, and host outreach emails | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/arxiv-papers` | `arxiv_papers_intel` — Official arXiv Atom API search, daily category radar, GitHub/HF code repos & Crossref DOI citations | `$0.01` |
 
 ```bash
 # 1. Inspect the full x402 discovery catalogs & OpenAPI 3.1 specs (HTTP 200)
@@ -130,9 +136,9 @@ curl -i -X POST https://r7ai.xyz/mcp/v1/korea-kimchi \
 
 ---
 
-## Live 10-Tool MCP & Cloud-Verified 11-Actor Fleet
+## Live 12-Tool MCP & Cloud-Verified 13-Actor Fleet
 
-**5 of 11 Actors are LIVE & public on Apify Store (`PAY_PER_EVENT`) today**; the remaining 6 are cloud-verified in 256 MB RAM and queued behind Apify's 5/day public release cap (all **10** non-PQC engines are already live with zero signup on `https://r7ai.xyz/mcp` and via x402 v2 REST).
+All **13 Actors are cloud-verified in 256 MB RAM** (live public `PAY_PER_EVENT` Actors on Apify Store + remaining staged behind Apify's daily public release cadence; all **12** non-PQC engines are already live with zero signup on `https://r7ai.xyz/mcp` and via x402 v2 REST).
 
 | Tool / Actor | Status & PPE Price | Capabilities & Blue-Ocean Coverage | Cloud Peak RAM | Apify Store |
 | :--- | :---: | :--- | :---: | :--- |
@@ -147,6 +153,8 @@ curl -i -X POST https://r7ai.xyz/mcp/v1/korea-kimchi \
 | ![MUSINSA](assets/musinsa-commerce-scraper.png) **`r7lab/musinsa-commerce-scraper`** | **Staged · `$0.80 / 1K`** | **Musinsa (무신사)** Korea #1 K-fashion pure-JSON scraper: real-time category rankings with live viewer/buyer counts, keyword search with KRW discounts, and verified customer reviews with sizing surveys *(live now via MCP & x402)* | **46–81 MB** | [`apify.com/r7lab/musinsa-commerce-scraper`](https://apify.com/r7lab/musinsa-commerce-scraper) |
 | ![SUBSTACK](assets/substack-newsletter-scraper.png) **`r7lab/substack-newsletter-scraper`** | **Staged · `$0.60 / 1K`** | **Substack** publication archives (`*.substack.com` & custom domains like `newsletter.pragmaticengineer.com`), clean LLM/RAG full-article Markdown, all 35 official category leaderboards (paid/trending/all) & cursor-paginated global post/Note search *(live now via MCP `substack_intel` & x402)* | **<85 MB** | [`apify.com/r7lab/substack-newsletter-scraper`](https://apify.com/r7lab/substack-newsletter-scraper) |
 | ![HN](assets/hacker-news-intelligence-api.png) **`r7lab/hacker-news-intelligence-api`** | **Staged · `$0.40 / 1K`** | **Hacker News** unified Firebase feeds (`top`/`best`/`new`/`ask`/`show`/`jobs`), Algolia full-text search, structured **`Ask HN: Who is hiring?`** recruiting leads (company, remote, salary, roles, emails, URLs) & flattened recursive comment trees *(live now via MCP `hacker_news_intel` & x402)* | **<85 MB** | [`apify.com/r7lab/hacker-news-intelligence-api`](https://apify.com/r7lab/hacker-news-intelligence-api) |
+| ![PODCAST](assets/podcast-rss-directory-scraper.png) **`r7lab/podcast-rss-directory-scraper`** | **Staged · `$0.50 / 1K`** | **Apple Podcasts** directory search & SSRF-safe streaming RSS 2.0 / Atom 1.0 XML parser: extract verified `<itunes:owner>` host outreach emails, MP3/M4A audio URLs, Podcasting 2.0 VTT/SRT transcripts & clean show notes *(live now via MCP `podcast_rss_intel`, `/podcast/api/mcp` & x402)* | **<85 MB** | [`apify.com/r7lab/podcast-rss-directory-scraper`](https://apify.com/r7lab/podcast-rss-directory-scraper) |
+| ![ARXIV](assets/arxiv-research-papers-scraper.png) **`r7lab/arxiv-research-papers-scraper`** | **Staged · `$0.40 / 1K`** | **arXiv Research Papers** official Atom API search, daily category radar & exact paper ID lookup with automatic GitHub/HuggingFace/project repo extraction, PDF/HTML5 links, venue hints & live Crossref DOI citation counts *(live now via MCP `arxiv_papers_intel`, `/arxiv/api/mcp` & x402)* | **<85 MB** | [`apify.com/r7lab/arxiv-research-papers-scraper`](https://apify.com/r7lab/arxiv-research-papers-scraper) |
 
 ---
 
@@ -188,7 +196,7 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 
 - **Memory footprint**: **46–106 MB peak RSS** (runs comfortably inside Apify's lowest 256 MB memory tier).
 - **Cold-start + execution**: **0.2–4.5 seconds** for typical payloads.
-- **Explicit JSON Schema**: All 11 Actors ship strict `input_schema.json` + typed `dataset_schema.json` fields and Overview views so MCP agents invoke parameters cleanly without hallucinating keys.
+- **Explicit JSON Schema**: All 13 Actors ship strict `input_schema.json` + typed `dataset_schema.json` fields and Overview views so MCP agents invoke parameters cleanly without hallucinating keys.
 
 ---
 
