@@ -31,6 +31,23 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 
 ---
 
+## Install as Agent Skills (Claude Code, Cursor, Codex, Gemini CLI)
+
+Install all 4 production-ready R7Lab Agent Skills (following the open [`skills.sh`](https://skills.sh) / Agent Skills specification) in one command — giving your coding or research agent exact playbooks for our zero-key Remote MCP servers, local VPC OCI containers, bulk 256 MB Apify PPE Actors, and `$0.01` x402 v2 USDC APIs:
+
+```bash
+npx skills add R7lab/r7lab-mcp-actors
+```
+
+| Skill | Path | Coverage & Execution Rails |
+| :--- | :--- | :--- |
+| **`pqc-tls-auditor`** | [`skills/pqc-tls-auditor/SKILL.md`](skills/pqc-tls-auditor/SKILL.md) | 5-group NIST ML-KEM & NSA CNSA 2.0 TLS 1.3 (RFC 8446 HRR), SSH `:22` KEXINIT, leaf X.509 expiry & `R7lab/pqc-radar@v1` CI gate via `pqc.r7ai.xyz/api/mcp`, `ghcr.io/r7lab/pqc-radar:latest --allow-private`, Apify PPE (`$1.00/1K`), and `$0.01` x402 batch API |
+| **`geo-aeo-llms-auditor`** | [`skills/geo-aeo-llms-auditor/SKILL.md`](skills/geo-aeo-llms-auditor/SKILL.md) | AI Search Readiness (GEO/AEO 0–100), `/llms.txt`, 10-bot `/robots.txt`, Schema.org JSON-LD, edge `Accept: text/markdown` & PQC TLS via `r7ai.xyz/geo/api/mcp`, `R7lab/geo-radar@v1`, Apify PPE (`$1.50/1K`), and `$0.01` x402 REST |
+| **`startup-research-intelligence`** | [`skills/startup-research-intelligence/SKILL.md`](skills/startup-research-intelligence/SKILL.md) | End-to-end B2B lead-gen & AI research across YC 6,425+ startups/founders/jobs, TrustMRR verified SaaS MRR/M&A multiples, HN `Who is hiring?`, Substack Markdown archives, Podcast host emails & arXiv code/citation papers via `r7ai.xyz/mcp`, Apify PPE, and x402 |
+| **`korea-market-intelligence`** | [`skills/korea-market-intelligence/SKILL.md`](skills/korea-market-intelligence/SKILL.md) | Seoul-native Upbit/Bithumb/Coinone Kimchi Premium + Hana Bank FX + Hyperliquid/OKX/Kraken perp funding, Musinsa K-Fashion rankings/reviews, and Naver Blog + KOSPI/KOSDAQ fundamentals via `r7ai.xyz/mcp`, Apify PPE, and x402 |
+
+---
+
 ## Three Ways to Connect: Hosted MCP, Apify Bulk & Direct x402 REST APIs
 
 | Option | Endpoint | Auth / Cost | Best For |
@@ -154,7 +171,7 @@ All **13 Actors are cloud-verified in 256 MB RAM** (live public `PAY_PER_EVENT` 
 | ![SUBSTACK](assets/substack-newsletter-scraper.png) **`r7lab/substack-newsletter-scraper`** | **Staged · `$0.60 / 1K`** | **Substack** publication archives (`*.substack.com` & custom domains like `newsletter.pragmaticengineer.com`), clean LLM/RAG full-article Markdown, all 35 official category leaderboards (paid/trending/all) & cursor-paginated global post/Note search *(live now via MCP `substack_intel` & x402)* | **<85 MB** | [`apify.com/r7lab/substack-newsletter-scraper`](https://apify.com/r7lab/substack-newsletter-scraper) |
 | ![HN](assets/hacker-news-intelligence-api.png) **`r7lab/hacker-news-intelligence-api`** | **Staged · `$0.40 / 1K`** | **Hacker News** unified Firebase feeds (`top`/`best`/`new`/`ask`/`show`/`jobs`), Algolia full-text search, structured **`Ask HN: Who is hiring?`** recruiting leads (company, remote, salary, roles, emails, URLs) & flattened recursive comment trees *(live now via MCP `hacker_news_intel` & x402)* | **<85 MB** | [`apify.com/r7lab/hacker-news-intelligence-api`](https://apify.com/r7lab/hacker-news-intelligence-api) |
 | ![PODCAST](assets/podcast-rss-directory-scraper.png) **`r7lab/podcast-rss-directory-scraper`** | **Staged · `$0.50 / 1K`** | **Apple Podcasts** directory search & SSRF-safe streaming RSS 2.0 / Atom 1.0 XML parser: extract verified `<itunes:owner>` host outreach emails, MP3/M4A audio URLs, Podcasting 2.0 VTT/SRT transcripts & clean show notes *(live now via MCP `podcast_rss_intel`, `/podcast/api/mcp` & x402)* | **<85 MB** | [`apify.com/r7lab/podcast-rss-directory-scraper`](https://apify.com/r7lab/podcast-rss-directory-scraper) |
-| ![ARXIV](assets/arxiv-research-papers-scraper.png) **`r7lab/arxiv-research-papers-scraper`** | **Staged · `$0.40 / 1K`** | **arXiv Research Papers** official Atom API search, daily category radar & exact paper ID lookup with automatic GitHub/HuggingFace/project repo extraction, PDF/HTML5 links, venue hints & live Crossref DOI citation counts *(live now via MCP `arxiv_papers_intel`, `/arxiv/api/mcp` & x402)* | **<85 MB** | [`apify.com/r7lab/arxiv-research-papers-scraper`](https://apify.com/r7lab/arxiv-research-papers-scraper) |
+| ![ARXIV](assets/arxiv-research-papers-scraper.png) **`r7lab/arxiv-research-papers-scraper`** | **Staged · `$0.50 / 1K`** | **arXiv Research Papers** official Atom API search, daily category radar & exact paper ID lookup with automatic GitHub/HuggingFace/project repo extraction, PDF/HTML5 links, venue hints & live Crossref DOI citation counts *(live now via MCP `arxiv_papers_intel`, `/arxiv/api/mcp` & x402)* | **<85 MB** | [`apify.com/r7lab/arxiv-research-papers-scraper`](https://apify.com/r7lab/arxiv-research-papers-scraper) |
 
 ---
 
