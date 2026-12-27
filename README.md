@@ -224,3 +224,11 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 ## License
 
 MIT License for documentation, MCP registry manifests, configs, icons, and SDK examples in this companion repository.
+
+## Standalone Zero-Key Pro Suites ($9 One-Time · Agensi)
+
+Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or attach directly inside your AI agent)?
+
+- **[Website Security, PQC TLS and AI Search Pro Suite ($9)](https://agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite)** — batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON
+- **[B2B Lead Export, Outreach and Market Intel Pro ($9)](https://agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — YC + HN hiring + Podcast `<itunes:owner>` emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV
+- [All 8 R7Lab Agent Skills (6 free + 2 Pro)](https://agensi.io/creators/r7lab)
