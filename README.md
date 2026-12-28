@@ -76,7 +76,34 @@ Paste into **Claude Desktop**, **Cursor** (`.cursor/mcp.json`), or **Windsurf** 
 }
 ```
 
-For stdio-only MCP clients that do not yet support remote Streamable HTTP directly, bridge via `mcp-remote`:
+For stdio-only MCP clients that do not yet support remote Streamable HTTP directly, use our zero-dependency Python CLI & stdio bridge ([`r7lab_mcp_cli.py`](r7lab_mcp_cli.py), stdlib-only, MIT):
+
+```bash
+# 1. List all 20 free MCP tools
+python3 r7lab_mcp_cli.py --list
+
+# 2. Call any tool directly from the terminal
+python3 r7lab_mcp_cli.py --tool gas_oracle --args '{"chains":["base"]}'
+
+# 3. Install globally as `r7lab-mcp` (zero runtime dependencies)
+pip install git+https://github.com/R7lab/r7lab-mcp-actors.git@v1.8.0
+r7lab-mcp --list
+```
+
+Claude Desktop / Cursor / Windsurf / Cline stdio config (no Node.js or API key required):
+
+```json
+{
+  "mcpServers": {
+    "r7lab": {
+      "command": "python3",
+      "args": ["/path/to/r7lab_mcp_cli.py", "--stdio"]
+    }
+  }
+}
+```
+
+Or bridge via `mcp-remote`:
 
 ```json
 {
@@ -161,9 +188,9 @@ curl -i -X POST https://r7ai.xyz/mcp/v1/korea-kimchi \
 
 ---
 
-## Live 12-Tool MCP & Cloud-Verified 13-Actor Fleet
+## Live 20-Tool MCP & Cloud-Verified 13-Actor Fleet
 
-All **13 Actors are cloud-verified in 256 MB RAM** (live public `PAY_PER_EVENT` Actors on Apify Store + remaining staged behind Apify's daily public release cadence; all **12** non-PQC engines are already live with zero signup on `https://r7ai.xyz/mcp` and via x402 v2 REST).
+All **20 MCP tools** are live with zero signup on `https://r7ai.xyz/mcp` and via x402 v2 REST (**21 endpoints total** including `pqc.r7ai.xyz/api/v1/audit-batch`). Below are the **13 cloud-verified 256 MB Apify Actors**; the 8 additional Web3/DeFi tools (`token_verdict`, `defi_yields_scan`, `wallet_audit`, `dex_trending_scan`, `gas_oracle`, `stablecoin_peg_health`, `crypto_sentiment_macro`, `ens_identity_lookup`) are documented in the x402 table above and discoverable via `python3 r7lab_mcp_cli.py --list`.
 
 | Tool / Actor | Status & PPE Price | Capabilities & Blue-Ocean Coverage | Cloud Peak RAM | Apify Store |
 | :--- | :---: | :--- | :---: | :--- |

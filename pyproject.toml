@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "r7lab-mcp"
+version = "1.8.0"
+description = "Zero-dependency Python CLI and stdio-to-Streamable-HTTP bridge for the R7Lab MCP Server (20 free pure-HTTP tools & 21 x402 APIs)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "R7Lab" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["mcp", "model-context-protocol", "web3", "defi", "crypto", "x402", "cli", "stdio-bridge"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.urls]
+Homepage = "https://r7ai.xyz/mcp"
+Repository = "https://github.com/R7lab/r7lab-mcp-actors"
+Issues = "https://github.com/R7lab/r7lab-mcp-actors/issues"
+
+[project.scripts]
+r7lab-mcp = "r7lab_mcp_cli:main"
+
+[tool.setuptools]
+py-modules = ["r7lab_mcp_cli"]
