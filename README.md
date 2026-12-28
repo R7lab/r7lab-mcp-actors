@@ -267,6 +267,8 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 | [`R7lab/quant-signal-mcp`](https://github.com/R7lab/quant-signal-mcp) | `io.github.R7lab/quant-signal-mcp` | `1.0.0` | Equities & crypto multi-factor quant signals, walk-forward backtest & risk sizing |
 | [`R7lab/openapi-security-mcp`](https://github.com/R7lab/openapi-security-mcp) | `io.github.R7lab/openapi-security-mcp` | `1.0.0` | OpenAPI OWASP API Top-10, security headers, SARIF & latency auditing |
 | [`R7lab/ui-design-audit-mcp`](https://github.com/R7lab/ui-design-audit-mcp) | `io.github.R7lab/ui-design-audit-mcp` | `1.0.0` | Offline UI/UX design system, WCAG 2.1 contrast, token extractor & CRO auditing |
+| [`R7lab/postgres-optimizer-mcp`](https://github.com/R7lab/postgres-optimizer-mcp) | `io.github.R7lab/postgres-optimizer-mcp` | `1.0.0` | Offline PostgreSQL schema, `EXPLAIN` JSON, migration lock & concurrent index optimizer |
+| [`R7lab/i18n-qa-mcp`](https://github.com/R7lab/i18n-qa-mcp) | `io.github.R7lab/i18n-qa-mcp` | `1.0.0` | Offline i18n localization QA, ICU/placeholder validator, RTL check & pseudo-locale generator |
 
 ## License
 
@@ -276,6 +278,7 @@ MIT License for documentation, MCP registry manifests, configs, icons, and SDK e
 
 Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or attach directly inside your AI agent)?
 
+- **[AI Agent Skill & Prompt-Injection Security Auditor Pro ($9)](https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro)** — offline scanner for `SKILL.md`, MCP JSON, prompts & tool scripts (Unicode smuggling, prompt injection, exfil sinks)
 - **[OpenAPI Spec, OWASP API Security & Latency Auditor Pro ($9)](https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro)** — OpenAPI/OWASP API security findings, schema diffs & latency audit reports
 - **[UI/UX Design System, WCAG Contrast & CRO Audit Pro ($9)](https://www.agensi.io/skills/ui-ux-design-system-wcag-contrast-cro-audit-pro)** — design system consistency, WCAG contrast checks & CRO audit reports
 - **[Equities & Crypto Multi-Factor Quant Signal & Risk CLI Pro ($9)](https://www.agensi.io/skills/equities-crypto-multi-factor-quant-signal-risk-cli-pro)** — multi-factor signals, walk-forward backtests & ATR / quarter-Kelly risk sizing
