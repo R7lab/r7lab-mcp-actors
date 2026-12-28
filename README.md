@@ -256,10 +256,17 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 
 - **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz) · [Remote MCP](https://pqc.r7ai.xyz/api/mcp) · Official MCP Registry `io.github.R7lab/pqc-radar`) — Zero-dependency RFC 8446 §4.2.8 empty-`key_share` 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH `KEXINIT`, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
 
-### R7Lab Open-Source Official MCP Registry Suite (MIT · Zero-API-Key · stdlib-only)
+### R7Lab Open-Source Official MCP Registry Suite (14 Flagship Servers · MIT · Zero-API-Key · stdlib-only)
+
+12 standalone MIT GHCR OCI servers below, alongside `R7lab/r7lab-mcp-actors` (`io.github.R7lab/r7lab-mcp-actors`, `1.8.0`) and `R7lab/pqc-radar` (`io.github.R7lab/pqc-radar`, `1.1.1`) above:
 
 | Repository | Registry ID | Version | Focus |
 | :--- | :--- | :---: | :--- |
+| [`R7lab/agent-security-mcp`](https://github.com/R7lab/agent-security-mcp) | `io.github.R7lab/agent-security-mcp` | `1.0.0` | Offline AI agent skill, MCP JSON & prompt-injection / exfil security auditor |
+| [`R7lab/docker-k8s-security-mcp`](https://github.com/R7lab/docker-k8s-security-mcp) | `io.github.R7lab/docker-k8s-security-mcp` | `1.0.0` | Offline Dockerfile, Docker Compose & Kubernetes CIS/NSA security auditor + SARIF 2.1.0 |
+| [`R7lab/pr-review-mcp`](https://github.com/R7lab/pr-review-mcp) | `io.github.R7lab/pr-review-mcp` | `1.0.0` | Offline Git diff security audit, breaking-change detection, PR checklist & SARIF 2.1.0 |
+| [`R7lab/postgres-optimizer-mcp`](https://github.com/R7lab/postgres-optimizer-mcp) | `io.github.R7lab/postgres-optimizer-mcp` | `1.0.0` | Offline PostgreSQL schema, `EXPLAIN` JSON, migration lock & concurrent index optimizer |
+| [`R7lab/i18n-qa-mcp`](https://github.com/R7lab/i18n-qa-mcp) | `io.github.R7lab/i18n-qa-mcp` | `1.0.0` | Offline i18n localization QA, ICU/placeholder validator, RTL check & pseudo-locale generator |
 | [`R7lab/web3-safety-mcp`](https://github.com/R7lab/web3-safety-mcp) | `io.github.R7lab/web3-safety-mcp` | `1.0.0` | Token rug check, wallet risk, DeFi yields, stablecoin pegs & multi-chain gas |
 | [`R7lab/geo-seo-mcp`](https://github.com/R7lab/geo-seo-mcp) | `io.github.R7lab/geo-seo-mcp` | `1.0.0` | AI Search GEO/AEO readiness, `/llms.txt` & AI crawler `robots.txt` auditing |
 | [`R7lab/crypto-arb-mcp`](https://github.com/R7lab/crypto-arb-mcp) | `io.github.R7lab/crypto-arb-mcp` | `1.0.0` | Crypto perps funding, Kimchi premium & prediction-market arbitrage |
@@ -267,18 +274,18 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 | [`R7lab/quant-signal-mcp`](https://github.com/R7lab/quant-signal-mcp) | `io.github.R7lab/quant-signal-mcp` | `1.0.0` | Equities & crypto multi-factor quant signals, walk-forward backtest & risk sizing |
 | [`R7lab/openapi-security-mcp`](https://github.com/R7lab/openapi-security-mcp) | `io.github.R7lab/openapi-security-mcp` | `1.0.0` | OpenAPI OWASP API Top-10, security headers, SARIF & latency auditing |
 | [`R7lab/ui-design-audit-mcp`](https://github.com/R7lab/ui-design-audit-mcp) | `io.github.R7lab/ui-design-audit-mcp` | `1.0.0` | Offline UI/UX design system, WCAG 2.1 contrast, token extractor & CRO auditing |
-| [`R7lab/postgres-optimizer-mcp`](https://github.com/R7lab/postgres-optimizer-mcp) | `io.github.R7lab/postgres-optimizer-mcp` | `1.0.0` | Offline PostgreSQL schema, `EXPLAIN` JSON, migration lock & concurrent index optimizer |
-| [`R7lab/i18n-qa-mcp`](https://github.com/R7lab/i18n-qa-mcp) | `io.github.R7lab/i18n-qa-mcp` | `1.0.0` | Offline i18n localization QA, ICU/placeholder validator, RTL check & pseudo-locale generator |
 
 ## License
 
 MIT License for documentation, MCP registry manifests, configs, icons, and SDK examples in this companion repository.
 
-## Standalone Zero-Key Pro Suites (One-Time · Agensi)
+## Standalone Zero-Key Pro Suites (16 Paid `$5–$9` + 1 Free · One-Time · Agensi)
 
 Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or attach directly inside your AI agent)?
 
+- **[Dockerfile, Compose & Kubernetes Manifest Security Pro ($9)](https://www.agensi.io/skills/dockerfile-compose-kubernetes-manifest-security-pro)** — 100% offline CIS/NSA auditor for Dockerfiles, Compose YAML & K8s manifests (redacted secrets, hardened patches & SARIF 2.1.0)
 - **[AI Agent Skill & Prompt-Injection Security Auditor Pro ($9)](https://www.agensi.io/skills/ai-agent-skill-prompt-injection-security-auditor-pro)** — offline scanner for `SKILL.md`, MCP JSON, prompts & tool scripts (Unicode smuggling, prompt injection, exfil sinks)
+- **[Postgres SQL Schema, EXPLAIN Plan & Index Optimizer Pro ($9)](https://www.agensi.io/skills/postgres-sql-schema-explain-plan-index-optimizer-pro)** — 100% offline Postgres `.sql` schema/migration & `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` index optimizer
 - **[OpenAPI Spec, OWASP API Security & Latency Auditor Pro ($9)](https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro)** — OpenAPI/OWASP API security findings, schema diffs & latency audit reports
 - **[UI/UX Design System, WCAG Contrast & CRO Audit Pro ($9)](https://www.agensi.io/skills/ui-ux-design-system-wcag-contrast-cro-audit-pro)** — design system consistency, WCAG contrast checks & CRO audit reports
 - **[Equities & Crypto Multi-Factor Quant Signal & Risk CLI Pro ($9)](https://www.agensi.io/skills/equities-crypto-multi-factor-quant-signal-risk-cli-pro)** — multi-factor signals, walk-forward backtests & ATR / quarter-Kelly risk sizing
@@ -286,7 +293,7 @@ Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or 
 - **[Motion Graphic Explainer & Data Chart Video Studio Pro ($9)](https://www.agensi.io/skills/motion-graphic-explainer-data-chart-video-studio-pro)** — deterministic JSON-to-video explainer & data chart renderer
 - **[Website Security, PQC TLS and AI Search Pro Suite ($9)](https://www.agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite)** — batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON
 - **[B2B Lead Export, Outreach and Market Intel Pro ($9)](https://www.agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — YC + HN hiring + Podcast `<itunes:owner>` emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV
-- **[Postgres SQL Schema, EXPLAIN Plan & Index Optimizer Pro ($9)](https://www.agensi.io/skills/postgres-sql-schema-explain-plan-index-optimizer-pro)** — 100% offline Postgres `.sql` schema/migration & `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` index optimizer
+- **[Git Diff, PR Security & Breaking-Change Review CLI Pro ($7)](https://www.agensi.io/skills/git-diff-pr-security-breaking-change-review-cli-pro)** — 100% offline unified-diff & git-diff reviewer (breaking Python/JS/TS/Go signatures, redacted secrets & SARIF 2.1.0)
 - **[i18n Localization QA, Placeholder & Pseudo-Locale Pro ($7)](https://www.agensi.io/skills/i18n-localization-qa-placeholder-pseudo-locale-pro)** — offline QA for JSON, ARB, iOS `.strings`, Android `strings.xml` & `.po` bundles (missing keys & broken ICU/printf)
 - **[Prod Incident Postmortem, Log Forensics & SLO Runbook Pro ($7)](https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro)** — automated incident timeline, log forensics & SLO runbook generator
 - **[Web3 Pre-Trade Safety, Wallet Audit & DeFi Yield Pro CLI ($7)](https://www.agensi.io/skills/web3-pre-trade-safety-wallet-audit-defi-yield-pro-cli)** — token safety verdict, multi-chain wallet risk & DeFi yield scanner CLI
