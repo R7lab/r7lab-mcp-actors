@@ -265,6 +265,8 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 | [`R7lab/crypto-arb-mcp`](https://github.com/R7lab/crypto-arb-mcp) | `io.github.R7lab/crypto-arb-mcp` | `1.0.0` | Crypto perps funding, Kimchi premium & prediction-market arbitrage |
 | [`R7lab/incident-postmortem-mcp`](https://github.com/R7lab/incident-postmortem-mcp) | `io.github.R7lab/incident-postmortem-mcp` | `1.0.0` | Production incident postmortem, log forensics & SLO burn-rate analysis |
 | [`R7lab/quant-signal-mcp`](https://github.com/R7lab/quant-signal-mcp) | `io.github.R7lab/quant-signal-mcp` | `1.0.0` | Equities & crypto multi-factor quant signals, walk-forward backtest & risk sizing |
+| [`R7lab/openapi-security-mcp`](https://github.com/R7lab/openapi-security-mcp) | `io.github.R7lab/openapi-security-mcp` | `1.0.0` | OpenAPI OWASP API Top-10, security headers, SARIF & latency auditing |
+| [`R7lab/ui-design-audit-mcp`](https://github.com/R7lab/ui-design-audit-mcp) | `io.github.R7lab/ui-design-audit-mcp` | `1.0.0` | Offline UI/UX design system, WCAG 2.1 contrast, token extractor & CRO auditing |
 
 ## License
 
@@ -281,8 +283,11 @@ Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or 
 - **[Motion Graphic Explainer & Data Chart Video Studio Pro ($9)](https://www.agensi.io/skills/motion-graphic-explainer-data-chart-video-studio-pro)** — deterministic JSON-to-video explainer & data chart renderer
 - **[Website Security, PQC TLS and AI Search Pro Suite ($9)](https://www.agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite)** — batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON
 - **[B2B Lead Export, Outreach and Market Intel Pro ($9)](https://www.agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — YC + HN hiring + Podcast `<itunes:owner>` emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV
+- **[Postgres SQL Schema, EXPLAIN Plan & Index Optimizer Pro ($9)](https://www.agensi.io/skills/postgres-sql-schema-explain-plan-index-optimizer-pro)** — 100% offline Postgres `.sql` schema/migration & `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)` index optimizer
+- **[i18n Localization QA, Placeholder & Pseudo-Locale Pro ($7)](https://www.agensi.io/skills/i18n-localization-qa-placeholder-pseudo-locale-pro)** — offline QA for JSON, ARB, iOS `.strings`, Android `strings.xml` & `.po` bundles (missing keys & broken ICU/printf)
 - **[Prod Incident Postmortem, Log Forensics & SLO Runbook Pro ($7)](https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro)** — automated incident timeline, log forensics & SLO runbook generator
 - **[Web3 Pre-Trade Safety, Wallet Audit & DeFi Yield Pro CLI ($7)](https://www.agensi.io/skills/web3-pre-trade-safety-wallet-audit-defi-yield-pro-cli)** — token safety verdict, multi-chain wallet risk & DeFi yield scanner CLI
 - **[Crypto Perps Funding, Arbitrage & Technical Scanner Pro CLI ($7)](https://www.agensi.io/skills/crypto-perps-funding-arbitrage-technical-scanner-pro-cli)** — perp funding spreads, cross-venue arbitrage & technical scanner CLI
+- **[Voiced Data-Story Vertical Video Studio (1080x1920) ($5)](https://www.agensi.io/skills/voiced-data-story-vertical-video-studio-1080x1920)** — turn one JSON storyboard into a 1080x1920 voiced vertical MP4 with animated KPIs, bars & kinetic captions
 - **[Viral Shortform Video Hook, Retention & Storyboard Builder (Free)](https://www.agensi.io/skills/viral-shortform-video-hook-retention-storyboard-builder)** — hook, retention curve & scene-by-scene storyboard generator
-- [All R7Lab Agent Skills on Agensi](https://agensi.io/creators/r7lab)
+- [All R7Lab Agent Skills on Agensi](https://www.agensi.io/creators/r7lab)
