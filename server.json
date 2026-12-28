@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.R7lab/r7lab-mcp-actors",
-  "title": "R7Lab MCP: Token Verdict, DeFi Yields, Podcast, arXiv, Substack, HN & GEO",
-  "description": "14 zero-key MCP tools: Token Verdict, DeFi Yields, Podcast, arXiv, Substack, HN, YC, Kimchi & GEO.",
-  "version": "1.5.0",
+  "title": "R7Lab MCP: Token Verdict, Wallet Audit, DeFi Yields, DEX & GEO",
+  "description": "16 zero-key MCP tools: Token Verdict, Wallet Audit, DeFi Yields, DEX Trending, Podcast, arXiv & GEO.",
+  "version": "1.6.0",
   "websiteUrl": "https://github.com/R7lab/r7lab-mcp-actors",
   "repository": {
     "url": "https://github.com/R7lab/r7lab-mcp-actors",
@@ -28,12 +28,14 @@
   "_meta": {
     "io.modelcontextprotocol.registry/publisher-provided": {
       "freeTier": "15 calls/hr without signup or API key via https://r7ai.xyz/mcp",
-      "x402RestDiscovery": "https://r7ai.xyz/.well-known/x402 (14 endpoints, $0.01-$0.02/call Base/Polygon USDC via PayAI & CDP facilitators, zero rate limit; 15 total with pqc.r7ai.xyz)",
+      "x402RestDiscovery": "https://r7ai.xyz/.well-known/x402 (16 endpoints, $0.01-$0.02/call Base/Polygon USDC via PayAI & CDP facilitators, zero rate limit; 17 total with pqc.r7ai.xyz)",
       "x402Scan": "https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902",
       "bulkHostedMcp": "https://mcp.apify.com/?actors=r7lab/pqc-tls-ssh-auditor,r7lab/geo-aeo-llms-auditor,r7lab/app-extension-store-scraper,r7lab/yc-startup-intelligence-scraper,r7lab/korea-kimchi-perp-api,r7lab/prediction-markets-arb-api,r7lab/trustmrr-revenue-scraper,r7lab/naver-blog-finance-scraper,r7lab/musinsa-commerce-scraper,r7lab/substack-newsletter-scraper,r7lab/hacker-news-intelligence-api,r7lab/podcast-rss-directory-scraper,r7lab/arxiv-research-papers-scraper",
       "categories": [
         "token-security",
+        "wallet-security",
         "defi-yields",
+        "dex-trending",
         "podcast-rss",
         "arxiv-research",
         "substack-newsletters",
@@ -50,7 +52,9 @@
       ],
       "tools": [
         "token_verdict: Pre-trade token safety & liquidity verdict (Base/Solana/EVM) combining DexScreener, GoPlus & RugCheck summary ($0.02 x402)",
+        "wallet_audit: Multi-chain wallet security & balance audit (GoPlus + batched RPC across 6 EVM chains + Solana) ($0.02 x402)",
         "defi_yields_scan: Risk-adjusted DeFiLlama yield pool scanner across 18,900+ pools on Base/Solana/EVM ($0.01 x402)",
+        "dex_trending_scan: DexScreener boosted-top & latest-profile token scanner with momentum scoring ($0.01 x402)",
         "podcast_rss_intel: Apple Podcasts directory search, SSRF-safe live RSS/Atom episode MP3/M4A & VTT transcripts, and verified host outreach emails",
         "arxiv_papers_intel: Official arXiv Atom API search, daily category radar, GitHub/HuggingFace code repo extraction & Crossref DOI citation counts",
         "substack_intel: Substack publication archives (*.substack.com & custom domains), full Markdown, 35 category leaderboards & global post/Note search",
