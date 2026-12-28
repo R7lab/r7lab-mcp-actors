@@ -256,14 +256,33 @@ Every engine in this suite was built by reverse-engineering clean HTTP/JSON/XHR 
 
 - **[PQC-Radar](https://github.com/R7lab/pqc-radar)** ([Live Web Prober](https://pqc.r7ai.xyz) · [Remote MCP](https://pqc.r7ai.xyz/api/mcp) · Official MCP Registry `io.github.R7lab/pqc-radar`) — Zero-dependency RFC 8446 §4.2.8 empty-`key_share` 5-group Post-Quantum TLS 1.3 (ML-KEM / RFC 10024), SSH `KEXINIT`, and GitHub Action CI regression gate (`R7lab/pqc-radar@v1`).
 
+### R7Lab Open-Source Official MCP Registry Suite (MIT · Zero-API-Key · stdlib-only)
+
+| Repository | Registry ID | Version | Focus |
+| :--- | :--- | :---: | :--- |
+| [`R7lab/web3-safety-mcp`](https://github.com/R7lab/web3-safety-mcp) | `io.github.R7lab/web3-safety-mcp` | `1.0.0` | Token rug check, wallet risk, DeFi yields, stablecoin pegs & multi-chain gas |
+| [`R7lab/geo-seo-mcp`](https://github.com/R7lab/geo-seo-mcp) | `io.github.R7lab/geo-seo-mcp` | `1.0.0` | AI Search GEO/AEO readiness, `/llms.txt` & AI crawler `robots.txt` auditing |
+| [`R7lab/crypto-arb-mcp`](https://github.com/R7lab/crypto-arb-mcp) | `io.github.R7lab/crypto-arb-mcp` | `1.0.0` | Crypto perps funding, Kimchi premium & prediction-market arbitrage |
+| [`R7lab/incident-postmortem-mcp`](https://github.com/R7lab/incident-postmortem-mcp) | `io.github.R7lab/incident-postmortem-mcp` | `1.0.0` | Production incident postmortem, log forensics & SLO burn-rate analysis |
+| [`R7lab/quant-signal-mcp`](https://github.com/R7lab/quant-signal-mcp) | `io.github.R7lab/quant-signal-mcp` | `1.0.0` | Equities & crypto multi-factor quant signals, walk-forward backtest & risk sizing |
+
 ## License
 
 MIT License for documentation, MCP registry manifests, configs, icons, and SDK examples in this companion repository.
 
-## Standalone Zero-Key Pro Suites ($9 One-Time · Agensi)
+## Standalone Zero-Key Pro Suites (One-Time · Agensi)
 
 Prefer downloadable, zero-API-key Python 3 CLI bundles you can run anywhere (or attach directly inside your AI agent)?
 
-- **[Website Security, PQC TLS and AI Search Pro Suite ($9)](https://agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite)** — batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON
-- **[B2B Lead Export, Outreach and Market Intel Pro ($9)](https://agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — YC + HN hiring + Podcast `<itunes:owner>` emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV
-- [All 8 R7Lab Agent Skills (6 free + 2 Pro)](https://agensi.io/creators/r7lab)
+- **[OpenAPI Spec, OWASP API Security & Latency Auditor Pro ($9)](https://www.agensi.io/skills/openapi-spec-owasp-api-security-latency-auditor-pro)** — OpenAPI/OWASP API security findings, schema diffs & latency audit reports
+- **[UI/UX Design System, WCAG Contrast & CRO Audit Pro ($9)](https://www.agensi.io/skills/ui-ux-design-system-wcag-contrast-cro-audit-pro)** — design system consistency, WCAG contrast checks & CRO audit reports
+- **[Equities & Crypto Multi-Factor Quant Signal & Risk CLI Pro ($9)](https://www.agensi.io/skills/equities-crypto-multi-factor-quant-signal-risk-cli-pro)** — multi-factor signals, walk-forward backtests & ATR / quarter-Kelly risk sizing
+- **[AI Search GEO/AEO & `/llms.txt` Technical Audit Suite Pro ($9)](https://www.agensi.io/skills/ai-search-geo-aeo-llms-txt-technical-audit-suite-pro)** — full GEO/AEO, `/llms.txt`, crawler matrix & technical remediation audit
+- **[Motion Graphic Explainer & Data Chart Video Studio Pro ($9)](https://www.agensi.io/skills/motion-graphic-explainer-data-chart-video-studio-pro)** — deterministic JSON-to-video explainer & data chart renderer
+- **[Website Security, PQC TLS and AI Search Pro Suite ($9)](https://www.agensi.io/skills/website-security-pqc-tls-and-ai-search-pro-suite)** — batch 100-domain PQC TLS + GEO/AEO + Chrome CRX3 audits -> Markdown/CSV/JSON
+- **[B2B Lead Export, Outreach and Market Intel Pro ($9)](https://www.agensi.io/skills/b2b-lead-export-outreach-and-market-intel-pro)** — YC + HN hiring + Podcast `<itunes:owner>` emails + arXiv + Korea Crypto + Prediction Markets -> CRM CSV
+- **[Prod Incident Postmortem, Log Forensics & SLO Runbook Pro ($7)](https://www.agensi.io/skills/prod-incident-postmortem-log-forensics-slo-runbook-pro)** — automated incident timeline, log forensics & SLO runbook generator
+- **[Web3 Pre-Trade Safety, Wallet Audit & DeFi Yield Pro CLI ($7)](https://www.agensi.io/skills/web3-pre-trade-safety-wallet-audit-defi-yield-pro-cli)** — token safety verdict, multi-chain wallet risk & DeFi yield scanner CLI
+- **[Crypto Perps Funding, Arbitrage & Technical Scanner Pro CLI ($7)](https://www.agensi.io/skills/crypto-perps-funding-arbitrage-technical-scanner-pro-cli)** — perp funding spreads, cross-venue arbitrage & technical scanner CLI
+- **[Viral Shortform Video Hook, Retention & Storyboard Builder (Free)](https://www.agensi.io/skills/viral-shortform-video-hook-retention-storyboard-builder)** — hook, retention curve & scene-by-scene storyboard generator
+- [All R7Lab Agent Skills on Agensi](https://agensi.io/creators/r7lab)
