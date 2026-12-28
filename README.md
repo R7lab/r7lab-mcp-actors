@@ -94,7 +94,7 @@ For stdio-only MCP clients that do not yet support remote Streamable HTTP direct
 ### Try Online on Glama
 
 View the R7Lab MCP server listing on [Glama (`R7lab/r7lab-mcp-actors`)](https://glama.ai/mcp/servers/R7lab/r7lab-mcp-actors) to:
-- Browse all 16 pure-HTTP MCP tools, schemas, and the live quality score badge.
+- Browse all 18 pure-HTTP MCP tools, schemas, and the live quality score badge.
 - Test the hosted Streamable-HTTP server online before installing using [Glama MCP Inspector](https://glama.ai/mcp/inspector).
 
 ### Option 2: Unlimited Bulk Apify Hosted MCP (`https://mcp.apify.com`)
@@ -120,9 +120,9 @@ See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json)
 
 Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** agents that want zero rate limits, higher per-call batch caps, and no account or API key. Every endpoint returns an immediate spec-compliant **HTTP `402 Payment Required`** challenge with **`extensions.bazaar`** discovery metadata and settles **`$0.01` USDC** on **Base** or **Polygon** via the [PayAI Facilitator](https://facilitator.payai.network) (`X-PAYMENT` / `PAYMENT-SIGNATURE` header; on-chain settlement runs only after successful tool execution, returning a base64 `X-PAYMENT-RESPONSE` receipt).
 
-- **Machine-readable x402 v2 discovery catalogs & live `x402scan.com` servers (17 total endpoints)**:
-  - **R7Lab 16-endpoint x402 v2 server**: [`https://r7ai.xyz/.well-known/x402`](https://r7ai.xyz/.well-known/x402) ([`.json`](https://r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://r7ai.xyz/openapi.json`](https://r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902`](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902)
-  - **PQC-Radar batch x402 v2 server (17th endpoint)**: [`https://pqc.r7ai.xyz/.well-known/x402`](https://pqc.r7ai.xyz/.well-known/x402) ([`.json`](https://pqc.r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://pqc.r7ai.xyz/openapi.json`](https://pqc.r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad`](https://www.x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad)
+- **Machine-readable x402 v2 discovery catalogs & live `x402scan.com` servers (19 total endpoints)**:
+  - **R7Lab 18-endpoint x402 v2 server**: [`https://r7ai.xyz/.well-known/x402`](https://r7ai.xyz/.well-known/x402) ([`.json`](https://r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://r7ai.xyz/openapi.json`](https://r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902`](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902)
+  - **PQC-Radar batch x402 v2 server (19th endpoint)**: [`https://pqc.r7ai.xyz/.well-known/x402`](https://pqc.r7ai.xyz/.well-known/x402) ([`.json`](https://pqc.r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://pqc.r7ai.xyz/openapi.json`](https://pqc.r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad`](https://www.x402scan.com/server/53de2b8c-5993-48a5-943d-6d1c61f88dad)
 
 | Direct x402 v2 REST Endpoint (`POST`) | Underlying MCP Tool / Engine | Price (Base / Polygon USDC) |
 | :--- | :--- | :---: |
@@ -143,6 +143,8 @@ Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** a
 | `https://r7ai.xyz/mcp/v1/defi-yields` | `defi_yields_scan` — DeFiLlama 18,900+ live yield pools across Base/Solana/EVM with stablecoin, TVL, IL-risk & risk-adjusted APY ranking | `$0.01` |
 | `https://r7ai.xyz/mcp/v1/wallet-audit` | `wallet_audit` — Multi-chain wallet security & balance audit (GoPlus + batched RPC across 6 EVM chains + Solana; sanctions, phishing, EOA/contract, USDC) | `$0.02` |
 | `https://r7ai.xyz/mcp/v1/dex-trending` | `dex_trending_scan` — DexScreener boosted-top & latest-profile token scanner with deduplicated pair enrichment & 0–100 momentum score | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/gas-oracle` | `gas_oracle` — Live gas & priority fees across 6 EVM chains + Solana with USD cost estimates for transfer, ERC-20 & DEX swap | `$0.01` |
+| `https://r7ai.xyz/mcp/v1/stablecoin-peg` | `stablecoin_peg_health` — DeFiLlama 490+ stablecoins peg deviation (bps), depeg alerts & 1d/7d supply deltas | `$0.01` |
 
 ```bash
 # 1. Inspect the full x402 discovery catalogs & OpenAPI 3.1 specs (HTTP 200)
