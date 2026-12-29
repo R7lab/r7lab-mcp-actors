@@ -33,7 +33,7 @@ Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server
 
 ## Install as Agent Skills (Claude Code, Cursor, Codex, Gemini CLI)
 
-Install all 4 production-ready R7Lab Agent Skills (following the open [`skills.sh`](https://skills.sh) / Agent Skills specification) in one command — giving your coding or research agent exact playbooks for our zero-key Remote MCP servers, local VPC OCI containers, bulk 256 MB Apify PPE Actors, and `$0.01` x402 v2 USDC APIs:
+Install all 4 production-ready R7Lab Agent Skills (following the open [`skills.sh`](https://skills.sh) / Agent Skills specification) in one command — giving your coding or research agent exact playbooks for our zero-key Remote MCP servers, local VPC OCI containers, bulk 256 MB Apify PPE Actors, and `$0.01–$0.02` x402 v2 USDC APIs:
 
 ```bash
 npx skills add R7lab/r7lab-mcp-actors
@@ -52,9 +52,9 @@ npx skills add R7lab/r7lab-mcp-actors
 
 | Option | Endpoint | Auth / Cost | Best For |
 | :--- | :--- | :--- | :--- |
-| **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free; `$0.01` x402 overflow) | Instant plug-and-play testing & interactive agent research |
+| **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free; `$0.01–$0.02` x402 overflow) | Instant plug-and-play testing & interactive agent research |
 | **2. Unlimited Bulk Apify MCP** | `https://mcp.apify.com/?actors=r7lab/...` | Apify API Token (Pay-Per-Event / usage) | Production pipelines, 1,000+ record batch runs & scheduled datasets |
-| **3. Direct x402 Paid REST APIs** | `https://r7ai.xyz/mcp/v1/<slug>` *(HTTP 402 + Bazaar)* | **No account / no API key** (`$0.01` USDC on Base or Polygon via PayAI) | Autonomous `x402-fetch` agents, zero hourly cap, instant pay-per-call |
+| **3. Direct x402 Paid REST APIs** | `https://r7ai.xyz/mcp/v1/<slug>` *(HTTP 402 + Bazaar)* | **No account / no API key** (`$0.01–$0.02` USDC on Base or Polygon via PayAI; `$0.02` for `token-verdict` & `wallet-audit`, `$0.01` for the other 18 + `pqc`) | Autonomous `x402-fetch` agents, zero hourly cap, instant pay-per-call |
 
 ### Option 1: Zero-Signup Free Hosted MCP (`https://r7ai.xyz/mcp`)
 
@@ -143,9 +143,9 @@ Need high-volume batch runs (1,000+ domains, full category scrapes, or persisten
 
 See [`examples/claude_desktop_config.json`](examples/claude_desktop_config.json) for the ready-to-paste Apify MCP config.
 
-### Option 3: Direct Pay-Per-Call x402 REST APIs (`$0.01` USDC on Base/Polygon, Zero Account)
+### Option 3: Direct Pay-Per-Call x402 REST APIs (`$0.01–$0.02` USDC on Base/Polygon, Zero Account)
 
-Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** agents that want zero rate limits, higher per-call batch caps, and no account or API key. Every endpoint returns an immediate spec-compliant **HTTP `402 Payment Required`** challenge with **`extensions.bazaar`** discovery metadata and settles **`$0.01` USDC** on **Base** or **Polygon** via the [PayAI Facilitator](https://facilitator.payai.network) (`X-PAYMENT` / `PAYMENT-SIGNATURE` header; on-chain settlement runs only after successful tool execution, returning a base64 `X-PAYMENT-RESPONSE` receipt).
+Built for autonomous **`x402-fetch`**, **Coinbase Bazaar**, and **`x402scan`** agents that want zero rate limits, higher per-call batch caps, and no account or API key. Every endpoint returns an immediate spec-compliant **HTTP `402 Payment Required`** challenge with **`extensions.bazaar`** discovery metadata and settles **`$0.02` USDC** for `token-verdict` / `wallet-audit` and **`$0.01` USDC** for the other 19 endpoints (18 on `r7ai.xyz` + 1 on `pqc.r7ai.xyz`) on **Base** or **Polygon** via the [PayAI Facilitator](https://facilitator.payai.network) (`X-PAYMENT` / `PAYMENT-SIGNATURE` header; on-chain settlement runs only after successful tool execution, returning a base64 `X-PAYMENT-RESPONSE` receipt). Non-custodial read-only service operated by **R7lab** (independent software studio, Seoul, South Korea) — [Terms](https://r7ai.xyz/terms) · [Privacy](https://r7ai.xyz/privacy).
 
 - **Machine-readable x402 v2 discovery catalogs & live `x402scan.com` servers (21 total endpoints)**:
   - **R7Lab 20-endpoint x402 v2 server**: [`https://r7ai.xyz/.well-known/x402`](https://r7ai.xyz/.well-known/x402) ([`.json`](https://r7ai.xyz/.well-known/x402.json)) · OpenAPI 3.1 (`x-payment-info`): [`https://r7ai.xyz/openapi.json`](https://r7ai.xyz/openapi.json) · **Live x402scan**: [`x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902`](https://www.x402scan.com/server/b9a9f5ab-7e7d-495c-84e3-fb55700a2902)
