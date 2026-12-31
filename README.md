@@ -12,6 +12,8 @@ Ultra-lightweight **256 MB pure-HTTP** intelligence & data extraction tools buil
 
 Connect instantly with **zero signup** via our direct Streamable-HTTP MCP server (**`https://r7ai.xyz/mcp`**, 15 calls/hr free), or scale to **1,000+ record batch runs** via Apify Hosted MCP (`https://mcp.apify.com`).
 
+> **Higher limits & unified key**: Grab an instant **`r7k_` key with 500 free trial credits** at [**r7ai.xyz/mcp/credits**](https://r7ai.xyz/mcp/credits) (`$10 = 25k` / `$25 = 75k` / `$99 = 400k` calls via Base/Solana USDC, zero KYC, `0` credits charged on errors) · B2B wholesale: [**r7ai.xyz/mcp/wholesale**](https://r7ai.xyz/mcp/wholesale).
+
 > **Try free in your browser (zero login)**:
 > - **GEO/AEO, `/llms.txt`, AI Crawler & Post-Quantum TLS Auditor (50-Company Census)**: [**r7ai.xyz/geo**](https://r7ai.xyz/geo)
 > - **Chrome Extension MV3 Security Auditor & App/Play Store Radar (30 Top Extensions / 311M Installs)**: [**r7ai.xyz/ext**](https://r7ai.xyz/ext)
