@@ -48,13 +48,14 @@ npx skills add R7lab/r7lab-mcp-actors
 
 ---
 
-## Three Ways to Connect: Hosted MCP, Apify Bulk & Direct x402 REST APIs
+## Four Ways to Connect: Hosted MCP, Apify Bulk, Direct x402 REST & Wholesale Monthly Keys
 
 | Option | Endpoint | Auth / Cost | Best For |
 | :--- | :--- | :--- | :--- |
 | **1. Free Direct Hosted MCP** | `https://r7ai.xyz/mcp` *(Streamable HTTP)* | **No signup / no API key** (`15 calls/hr` free; `$0.01–$0.02` x402 overflow) | Instant plug-and-play testing & interactive agent research |
 | **2. Unlimited Bulk Apify MCP** | `https://mcp.apify.com/?actors=r7lab/...` | Apify API Token (Pay-Per-Event / usage) | Production pipelines, 1,000+ record batch runs & scheduled datasets |
 | **3. Direct x402 Paid REST APIs** | `https://r7ai.xyz/mcp/v1/<slug>` *(HTTP 402 + Bazaar)* | **No account / no API key** (`$0.01–$0.02` USDC on Base or Polygon via PayAI; `$0.02` for `token-verdict` & `wallet-audit`, `$0.01` for the other 18 + `pqc`) | Autonomous `x402-fetch` agents, zero hourly cap, instant pay-per-call |
+| **4. Wholesale Monthly API Keys** | [`https://r7ai.xyz/mcp/wholesale`](https://r7ai.xyz/mcp/wholesale) | Dedicated `X-API-Key` / `Bearer` (`Starter $29/mo` 2k · `Growth $89/mo` 10k · `Scale $249/mo` 35k · **`USDC -15%`**) | SaaS/API platforms, B2B redistribution, predictable monthly billing |
 
 ### Option 1: Zero-Signup Free Hosted MCP (`https://r7ai.xyz/mcp`)
 
@@ -184,6 +185,31 @@ curl -s https://pqc.r7ai.xyz/.well-known/x402 | jq '.endpoints | map({url, price
 curl -i -X POST https://r7ai.xyz/mcp/v1/korea-kimchi \
   -H "Content-Type: application/json" \
   -d '{"mode":"kimchi_premium","symbols":["BTC","ETH","SOL"]}'
+```
+
+### Option 4: Wholesale / Bulk Monthly API Keys (`X-API-Key`)
+
+Building an agent platform, analytics product, or API catalog and prefer **predictable monthly billing + commercial redistribution** over per-call x402 wallet signing? Provision a metered key at **[`https://r7ai.xyz/mcp/wholesale`](https://r7ai.xyz/mcp/wholesale)** (works across all 20 `POST /mcp/v1/*` REST endpoints and `/mcp` Streamable HTTP).
+
+| Tier | Calls / Month | Monthly (Card / Invoice) | Monthly (USDC, `-15%`) | Highlights |
+| :--- | ---: | ---: | ---: | :--- |
+| **Starter** | `2,000` | `$29/mo` | `$24.65/mo` | All 20 feeds, `X-API-Key` / `Bearer`, commercial redistribution |
+| **Growth** | `10,000` | `$89/mo` | `$75.65/mo` | Higher RPM ceiling, per-tool usage breakdown |
+| **Scale** | `35,000` | `$249/mo` | `$211.65/mo` | Optional scoped `allowed_tools`, custom volume & invoice billing |
+
+- **Free 7-day 1,000-call sandbox key**: request directly at [`https://r7ai.xyz/mcp/wholesale`](https://r7ai.xyz/mcp/wholesale).
+- **Failed calls never count**: `4xx` validation errors and `5xx` upstream failures do not decrement monthly quota.
+- **Commercial redistribution permitted**: bundle, embed, or resell under active subscription.
+
+```bash
+# Call any /mcp/v1/* feed with your dedicated partner key
+curl -s -X POST https://r7ai.xyz/mcp/v1/substack \
+  -H "X-API-Key: r7p_YOUR_KEY" -H "Content-Type: application/json" \
+  -d '{"mode":"search","query":"AI agents","limit":10}'
+
+# Check real-time monthly quota & per-tool usage (Bearer also supported)
+curl -s https://r7ai.xyz/mcp/partner/usage \
+  -H "Authorization: Bearer r7p_YOUR_KEY"
 ```
 
 ---
