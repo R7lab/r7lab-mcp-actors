@@ -1,5 +1,8 @@
 # R7Lab 256MB Pure-HTTP MCP Server & Apify Actors
 
+> **24h Fixed-Scope Custom Builds & Seoul-IP Feeds (`$79–$199`)**: Need live KOSPI equities (`0.23s`), Upbit/Bithumb/Coinone Kimchi spreads (`0.37s`), Naver Blog consumer-buzz reviews (`0.58s`), or a custom Python FastMCP connector? Request a **free 10-row live sample** at [`hello@r7ai.xyz`](mailto:hello@r7ai.xyz?subject=Seoul-IP%2010-row%20sample%20request).
+
+
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-r7lab-r7lab-mcp-actors-70ff1cd9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-r7lab-r7lab-mcp-actors-70ff1cd9)
 
 [![Direct Free MCP](https://img.shields.io/badge/Free_Hosted_MCP-r7ai.xyz%2Fmcp-6366F1?style=flat-square)](https://r7ai.xyz/mcp)
